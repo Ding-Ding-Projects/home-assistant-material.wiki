@@ -18,6 +18,11 @@ several selected engines, the form suggests shared options and voices. Audio for
 manual entries remain available when the engine cannot supply metadata. The available values
 depend on the integration that runs the action.
 
+For **Sensibo: Enable Climate React**, turn on the high- or low-temperature state. Choose
+**Power**, **Target temperature**, or **Operating mode** to add its control. The operating mode
+uses the modes reported by the selected Sensibo entities. Use the provider's supported values
+for fan level and swing.
+
 Use **Additional data** for keys an action does not give their own controls. The form keeps
 these keys alongside the declared fields. Actions without field selectors use a visual editor
 for the whole action data map. An action with no input fields, such as **Next track**, shows
@@ -26,6 +31,9 @@ its target picker without an empty action data editor.
 **Fire manual event** also uses the visual dictionary for its payload. The event type stays
 editable because integrations and automations can define their own names. **Play media** lets
 you browse for a media item and fills its ID and type together.
+**To-do list: Update item** and **Remove item** offer item names from one selected list you can
+read. **ONVIF: PTZ** offers presets reported by the selected cameras. Manual values remain
+available when the editor has no list for the target.
 
 In a text field, **Build text** opens with the existing text. Place the caret and choose a
 dynamic piece, or drag the piece into the text. The editor keeps the characters on both sides.
@@ -43,9 +51,13 @@ setting, including actions you insert into a nested sequence.
 - [Play media](https://ding-ding-projects.github.io/home-assistant-material/demo/#/config/automation/edit/demo_play_media):
   browse the synthetic sample, save, and reopen it. The Next track action has a target and
   needs no input values.
+- [Complete a to-do item](https://ding-ding-projects.github.io/home-assistant-material/demo/#/config/automation/edit/demo_todo_item):
+  open **Update item**, choose an item from the sample **Shopping List**, and save. Use
+  **Run now** to mark the selected sample item complete, then open the sample list to see it.
 
 The demo stores automation edits in the browser. Speech is simulated, and the scene changes
-sample entities. The demo uses its own data and requires no Home Assistant account.
+sample entities. The sample list starts fresh on reload. The demo uses its own data and
+requires no Home Assistant account.
 
 The [speech editor screenshot](https://github.com/Ding-Ding-Projects/home-assistant-material/blob/main/docs/screenshots/automation-speech-dictionary-demo.png) was
 captured from the published browser demo for source `bb55f1bb6aac29b380bf6ddc1dcfad5cbcb63d8f`
