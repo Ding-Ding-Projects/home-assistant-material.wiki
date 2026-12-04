@@ -20,3 +20,7 @@ These controls act on sample data in the browser.
 The project website also carries both complete articles. Read the
 [action dictionary guide](https://ding-ding-projects.github.io/home-assistant-material/guides/features/automations/visual-action-dictionaries.html)
 or the [dashboard editing guide](https://ding-ding-projects.github.io/home-assistant-material/guides/features/dashboards/visual-configuration.html).
+
+## Home Assistant release notes
+
+Read the current release notes for Home Assistant Core, Supervisor, and OS on the [updates page](https://ding-ding-projects.github.io/home-assistant-material-updates/).
